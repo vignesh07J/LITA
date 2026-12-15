@@ -1,5 +1,7 @@
 # LITA — Local Intelligence & Technical Assistant
 
+**Status: 🚧 Work in progress.** LITA currently reads project files and makes small edits on command. More features are being built.
+
 LITA is a fully local AI coding assistant powered by Ollama (`qwen3:8b` and `nomic-embed-text`) with a FastAPI WebSocket backend and a React web interface. It runs completely on your own machine with no external API keys, inspecting workspace files, proposing small edits for your approval, and running local tests.
 
 ## Features
@@ -128,11 +130,15 @@ LITA/
 
 ## Current Status & Roadmap
 
-**Current status**: Early usable MVP. LITA reliably reads workspace files, proposes small scoped edits for explicit approval, runs targeted Python unit tests, and persists conversation history.
+**Done**:
+- [x] Local LLM chat and planning via Ollama (`qwen3:8b`) with no external API keys
+- [x] Workspace-scoped file listing, reading, and small file edits behind explicit user approval
+- [x] Scoped Python syntax checks and `unittest` execution inside `workspace/`
+- [x] FastAPI WebSocket backend, React web UI (`lita-ui/`), and SQLite conversation history
 
-**Roadmap**:
+**Planned**:
 - [ ] Stronger multi-file editing and broader language test runners
-- [ ] Tighter integration of web research and long-term memory tools into the V3 tool registry
+- [ ] Tighter integration of web research and long-term memory (`nomic-embed-text`) tools into the V3 tool registry
 - [ ] Unified CLI entrypoints and packaging
 
 ## Author
