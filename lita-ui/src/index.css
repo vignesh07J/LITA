@@ -1,0 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+body { @apply bg-void text-ink font-sans antialiased; background-image: radial-gradient(circle at top, rgba(229, 57, 69, 0.05), transparent 35rem); }
+button, summary { -webkit-tap-highlight-color: transparent; }
+::selection { background-color: rgba(229, 57, 69, 0.25); color: #F4F4F5; }
+* { scrollbar-width: thin; scrollbar-color: theme("colors.hairline") transparent; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background-color: theme("colors.hairline"); border-radius: 4px; }
+summary::-webkit-details-marker { display: none; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }

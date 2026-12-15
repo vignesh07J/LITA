@@ -1,0 +1,68 @@
+# Python environments and bytecode
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+.nox/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# Frontend dependencies and generated output
+node_modules/
+**/dist/
+**/build/
+*.js.map
+*.css.map
+/lita-integration/
+
+# Local logs and runtime state
+/logs/
+*.log
+*.log.*
+/.lita/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Local environment files and private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated review/source bundles
+*.zip
+/lita_review_bundle.zip
+/lita_source.zip
+
+# Local assistant instructions and review artifacts
+/recovery_review/
+/AGENTS.md
+/.github/copilot-instructions.md
+
+# Operating system and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.swp
+*~
+
+# Keep the workspace and its separate Git repository outside the app repo
+/workspace/

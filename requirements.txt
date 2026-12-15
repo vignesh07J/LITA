@@ -1,0 +1,16 @@
+# Core runtime & LLM
+ollama>=0.6.2
+pydantic>=2.13.5
+
+# FastAPI backend & WebSocket server
+fastapi>=0.141.1
+starlette>=1.6.0
+uvicorn>=0.53.0
+websockets>=17.1
+httpx>=0.28.1
+
+# Controlled web research tool
+ddgs>=9.16.0
+
+# Optional: legacy PySide6 desktop UI (ui/app.py, agent/lita_app.py)
+# PySide6>=6.11.2
